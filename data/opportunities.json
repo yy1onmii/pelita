@@ -1,0 +1,34 @@
+[
+  {
+    "nama": "Olimpiade Sains Nasional (OSN) Pendidikan Dasar",
+    "jenis": "Pembinaan & Kompetisi",
+    "minIndeks": 65,
+    "bidang": ["sains", "teknologi"],
+    "info": "Ajang talenta sains berjenjang untuk peserta didik SD/MI dan SMP/MTs sederajat oleh Pusat Prestasi Nasional (Puspresnas). Hubungi guru pembina atau operator sekolah untuk pendaftaran.",
+    "url": "https://pusatprestasinasional.kemendikdasmen.go.id/"
+  },
+  {
+    "nama": "Olimpiade Penelitian Siswa Indonesia (OPSI) SMP",
+    "jenis": "Kompetisi",
+    "minIndeks": 60,
+    "bidang": ["sains", "teknologi", "sosial"],
+    "info": "Kompetisi karya ilmiah dan penelitian siswa jenjang SMP/MTs sederajat dalam bidang IPA, IPS, dan Ilmu Pengetahuan Terapan. Cek panduan dan jadwal pendaftaran melalui operator sekolah.",
+    "url": "https://sma-pusatprestasinasional.kemendikdasmen.go.id/opsi-smp/"
+  },
+  {
+    "nama": "Program Indonesia Pintar (PIP) Pendidikan Dasar",
+    "jenis": "Beasiswa",
+    "minIndeks": 55,
+    "bidang": ["semua"],
+    "info": "Bantuan biaya pendidikan tunai dari Kemendikdasmen untuk peserta didik jenjang SD dan SMP sederajat agar dapat terus bersekolah. Cek status penerimaan menggunakan NISN dan NIK.",
+    "url": "https://pip.kemendikdasmen.go.id/"
+  },
+  {
+    "nama": "Sistem Informasi Manajemen Talenta (SIMT)",
+    "jenis": "Pembinaan",
+    "minIndeks": 65,
+    "bidang": ["semua"],
+    "info": "Basis data dan portal kurasi prestasi nasional milik Puspresnas untuk mencatat rekam jejak prestasi peserta didik jenjang dasar guna mendukung pengembangan talenta berkelanjutan.",
+    "url": "https://simt.kemendikdasmen.go.id/"
+  }
+]
